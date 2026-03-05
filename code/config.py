@@ -6,6 +6,6 @@ class config():
     RapidAPI_Host = "mboum-finance.p.rapidapi.com"
 
     headers = {
-        "X-RapidAPI-Key": API_Key,
+        "X-RapidAPI-Key": "api key",
         "X-RapidAPI-Host": RapidAPI_Host
     }
